@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A long-term learning roadmap for Systems, Infrastructure, Distributed Systems and AI Infrastructure Engineering.">
+<title>Systems & Infrastructure Engineering — Learning Roadmap</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172239;--text:#e8edf7;--muted:#a9b5ca;--line:#293650;--accent:#72a7ff;--green:#66d6ad;--gold:#f2c879;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#0b1020,#0e1526 45%,#0b1020);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:var(--max);margin:auto;padding:28px 22px 80px}
+.hero{padding:54px 0 34px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.12;max-width:850px;margin:14px 0}.lead{font-size:1.12rem;color:var(--muted);max-width:780px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.pill{border:1px solid var(--line);background:#111a2b;padding:6px 12px;border-radius:999px;color:var(--muted);font-size:.85rem}
+nav{position:sticky;top:0;z-index:5;background:#0d1424ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .navinner{max-width:var(--max);margin:auto;padding:10px 22px;display:flex;gap:16px;overflow:auto;white-space:nowrap;font-size:.88rem}
+section{padding:34px 0;border-bottom:1px solid var(--line);scroll-margin-top:60px}.section-kicker{color:var(--green);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800}
+h2{font-size:1.8rem;line-height:1.25;margin:6px 0 18px}h3{font-size:1.17rem;margin:0 0 8px;color:#f2f5fc}h4{margin:16px 0 6px;color:#dce7fa}
+p{margin:8px 0 14px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.card p:last-child{margin-bottom:0}.tag{display:inline-block;color:var(--green);font-size:.76rem;font-weight:750;margin-bottom:5px}
+ul,ol{padding-left:22px}li{margin:4px 0}table{width:100%;border-collapse:collapse;margin:14px 0;background:var(--panel);border-radius:12px;overflow:hidden}th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--panel2);color:#dce7fa}tr:last-child td{border-bottom:0}
+.flow{display:grid;gap:8px;max-width:760px;margin:20px auto}.flowbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;text-align:center;padding:15px}.arrow{text-align:center;color:var(--accent);font-size:1.4rem;line-height:1}
+.callout{border-left:3px solid var(--green);background:#10251f;padding:14px 17px;border-radius:0 10px 10px 0;margin:16px 0}.warning{border-left-color:var(--gold);background:#2a2112}
+.project{border:1px solid var(--line);border-radius:12px;padding:15px;background:#10192a;margin:10px 0}.project strong{color:#fff}
+.phasehead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.duration{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted)}
+.resources a{display:inline-block;margin:3px 0}.timeline{border-left:2px solid #39527b;margin:18px 0 0 8px;padding-left:20px}.timeline article{position:relative;margin:0 0 22px}.timeline article:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--accent);left:-26px;top:8px}
+footer{padding-top:28px;color:var(--muted);font-size:.9rem}.small{font-size:.88rem;color:var(--muted)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding-left:16px;padding-right:16px}nav .navinner{padding-left:16px}th,td{padding:9px;font-size:.9rem}}
+@media print{body{background:#fff;color:#111}.card,.flowbox,.project,table{background:#fff;color:#111;border-color:#bbb}h1,h2,h3,h4,th{color:#111}.muted,.small,footer{color:#444}nav{display:none}.hero{padding-top:0}a{color:#174ea6}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><div class="navinner">
+<a href="#overview">Overview</a><a href="#phase1">Phase 1</a><a href="#phase2">Phase 2</a><a href="#phase3">Phase 3</a><a href="#phase4">AI Infrastructure</a><a href="#phase5">Security</a><a href="#specialize">Specialization</a><a href="#year1">Year 1</a><a href="#resources">Resources</a><a href="#method">Study Method</a>
+</div></nav>
+<main class="wrap">
+<header class="hero">
+<div class="eyebrow">Long-term technical career strategy</div>
+<h1>Systems & Infrastructure Engineering</h1>
+<p class="lead">A staged learning roadmap from Computer Science fundamentals to systems engineering, distributed infrastructure, AI infrastructure and one deep technical specialization.</p>
+<div class="meta"><span class="pill">C · C++ · Rust · Python</span><span class="pill">Linux · OS · Networking</span><span class="pill">Distributed Systems</span><span class="pill">AI / GPU Systems</span><span class="pill">Database · Storage · Security</span></div>
+</header>
+
+<section id="overview">
+<div class="section-kicker">The big picture</div><h2>1. Build one foundation, then specialize</h2>
+<p>These job titles are not completely separate career paths. Many share the same underlying skills. Start with common computer science and systems foundations, move into infrastructure engineering, and only then choose a deep technical domain.</p>
+<div class="flow">
+<div class="flowbox"><strong>Computer Science Fundamentals</strong><br><span class="muted">Algorithms · Mathematics · Computer Architecture</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>Systems Engineering</strong><br><span class="muted">C · C++ · Rust · Linux · Operating Systems · Networking</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>Infrastructure Engineering</strong><br><span class="muted">Distributed Systems · Databases · Storage · Cloud · Reliability</span></div><div class="arrow">↓</div>
+<div class="grid">
+<div class="flowbox"><strong>AI Infrastructure</strong><br><span class="muted">GPU · CUDA · Inference · ML Systems</span></div>
+<div class="flowbox"><strong>Systems & Infrastructure Security</strong><br><span class="muted">Kernel · Isolation · Cloud Security</span></div>
+<div class="flowbox"><strong>Database & Storage</strong><br><span class="muted">Storage Engines · Indexing · Transactions</span></div>
+<div class="flowbox"><strong>Performance Engineering</strong><br><span class="muted">Profiling · Optimization · Concurrency</span></div>
+</div></div>
+<div class="callout"><strong>Guiding principle:</strong> Do not try to learn GPU, databases, security, kernels, compilers and cloud all at once. Build transferable foundations first, explore several areas through small projects, then go deep in one.</div>
+</section>
+
+<section id="phase1">
+<div class="phasehead"><div><div class="section-kicker">Phase 1</div><h2>2. Computer Science Fundamentals</h2></div><span class="duration">Approx. 3–5 months</span></div>
+<p>Understand how programs and computers work, rather than only learning syntax.</p>
+<div class="grid">
+<div class="card"><h3>Programming</h3><ul><li><strong>C:</strong> pointers, memory, structures, file I/O</li><li><strong>C++:</strong> OOP, STL, templates, RAII</li><li><strong>Advanced C++:</strong> move semantics, smart pointers, concurrency</li><li><strong>Python:</strong> scripting, automation and ML ecosystem</li><li><strong>Rust:</strong> introduce later, after systems foundations</li></ul></div>
+<div class="card"><h3>Data Structures & Algorithms</h3><ul><li>Arrays, linked lists, stacks and queues</li><li>Trees, heaps and hash tables</li><li>Graphs, sorting and searching</li><li>Dynamic programming</li><li>Time and space complexity</li></ul></div>
+<div class="card"><h3>Mathematics</h3><ul><li>Discrete mathematics and logic</li><li>Linear algebra</li><li>Probability and statistics</li><li>Calculus fundamentals</li><li>Number theory and numerical methods</li></ul></div>
+<div class="card"><h3>Computer Architecture</h3><ul><li>Binary, hexadecimal and Boolean algebra</li><li>CPU, registers, ALU and instruction sets</li><li>Cache, RAM and virtual memory</li><li>Pipelining and interrupts</li><li>CPU vs GPU architecture</li></ul></div>
+</div>
+<h4>Suggested resources</h4><ul class="resources">
+<li><a href="https://cs50.harvard.edu/x/">CS50x — programming and CS fundamentals</a></li>
+<li><a href="https://www.nand2tetris.org/">Nand2Tetris — hardware-to-software foundations</a></li>
+<li><em>Computer Systems: A Programmer’s Perspective (CS:APP)</em> — computer systems</li>
+<li><a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf">MIT Mathematics for Computer Science</a> — discrete mathematics</li>
+</ul>
+</section>
+
+<section id="phase2">
+<div class="phasehead"><div><div class="section-kicker">Phase 2</div><h2>3. Systems Engineering Foundation</h2></div><span class="duration">Approx. 4–6 months</span></div>
+<p>This phase develops the ability to understand and build software close to the operating system and hardware.</p>
+<div class="grid">
+<div class="card"><h3>Linux & Systems Tools</h3><ul><li>Filesystem, shell and Bash</li><li>Permissions, processes and threads</li><li>Signals, pipes and file descriptors</li><li>System calls and memory management</li><li>GCC, GDB, Make and CMake</li></ul></div>
+<div class="card"><h3>Operating Systems</h3><ul><li>Processes, threads and scheduling</li><li>Virtual memory, paging and allocation</li><li>Mutexes, semaphores and synchronization</li><li>Deadlocks and IPC</li><li>Filesystems and user-kernel interaction</li></ul></div>
+<div class="card"><h3>Computer Networking</h3><ul><li>OSI and TCP/IP models</li><li>IP addressing and subnetting</li><li>TCP vs UDP, DNS and routing</li><li>HTTP/HTTPS and TLS</li><li>Socket programming</li></ul></div>
+<div class="card"><h3>Core tools</h3><ul><li>Linux environment (Ubuntu is a practical start)</li><li>Git and GitHub</li><li>Compiler and debugger</li><li>Command-line tools</li><li>Basic testing and profiling</li></ul></div>
+</div>
+<h4>Projects</h4>
+<div class="project"><strong>1. Mini Unix Shell</strong><br><span class="muted">C/C++ · processes · system calls · pipes</span><br>Implement command execution, arguments, built-in commands, pipes and basic redirection.</div>
+<div class="project"><strong>2. Multithreaded Web Server</strong><br><span class="muted">C++ · networking · threads · sockets</span><br>Accept multiple clients, parse simple HTTP requests and return responses.</div>
+<div class="project"><strong>3. Memory Allocator</strong><br><span class="muted">C · pointers · memory management</span><br>Build a small allocator to understand blocks, free lists, fragmentation and allocation strategies.</div>
+<h4>Resources</h4><ul class="resources">
+<li><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/">Operating Systems: Three Easy Pieces (free online book)</a></li>
+<li><a href="https://csapp.cs.cmu.edu/">Computer Systems: A Programmer’s Perspective</a></li>
+<li><em>Computer Networking: A Top-Down Approach</em></li>
+<li><a href="https://beej.us/guide/bgnet/">Beej’s Guide to Network Programming</a></li>
+</ul>
+</section>
+
+<section id="phase3">
+<div class="phasehead"><div><div class="section-kicker">Phase 3</div><h2>4. Infrastructure Engineering</h2></div><span class="duration">Approx. 5–7 months</span></div>
+<h3>A. Database Internals</h3>
+<p>Study how data is represented, indexed, written to disk, queried and recovered after failures.</p>
+<ul><li>Database architecture and storage layout</li><li>B-Trees / B+ Trees and hash indexes</li><li>LSM Trees and log-structured storage</li><li>Transactions, ACID and concurrency control</li><li>MVCC, buffer pools and write-ahead logging (WAL)</li><li>Query processing and query optimization</li></ul>
+<div class="project"><strong>Project: Build a Database Engine in C++</strong><br>Start with persistent key-value storage. Add an index, basic query operations, a buffer pool, WAL and crash recovery incrementally. Document limitations and test data integrity.</div>
+<p class="resources">Resources: <em>Database Internals</em> by Alex Petrov · <a href="https://15445.courses.cs.cmu.edu/">CMU Database Systems</a> · <em>Designing Data-Intensive Applications</em>.</p>
+<h3>B. Distributed Systems</h3>
+<p>Learn how independent machines coordinate, exchange data and continue operating when components fail.</p>
+<ul><li>Client-server architecture, RPC and gRPC</li><li>Message queues and service discovery</li><li>Replication, partitioning and sharding</li><li>Consistency models and eventual consistency</li><li>Consensus, Raft and leader election</li><li>Fault tolerance and distributed transactions</li></ul>
+<div class="project"><strong>Project: Distributed Key-Value Store</strong><br>Build multiple nodes, replication, a leader-follower model, basic failure detection and eventually a Raft-based consensus implementation. Begin with a simpler replicated prototype before implementing consensus.</div>
+<p class="resources">Resources: <a href="https://pdos.csail.mit.edu/6.5840/">MIT 6.5840 Distributed Systems</a> · <em>Designing Data-Intensive Applications</em> · <a href="https://raft.github.io/">Raft visualization and paper links</a>.</p>
+<h3>C. Cloud Infrastructure</h3>
+<ul><li>Virtualization and containers</li><li>Docker and Kubernetes fundamentals</li><li>Cloud networking, load balancing and reverse proxies</li><li>CI/CD and infrastructure as code</li><li>Monitoring, logging and alerting</li><li>Cloud platform fundamentals (AWS or GCP)</li></ul>
+<div class="project"><strong>Project: Deploy your distributed service</strong><br>Containerize the key-value store, deploy it to a small cluster or local Kubernetes environment, and add logs, metrics, health checks and deployment documentation.</div>
+<p class="resources">Resources: <a href="https://docs.docker.com/">Docker documentation</a> · <a href="https://kubernetes.io/docs/">Kubernetes documentation</a> · <a href="https://skillbuilder.aws/">AWS Skill Builder</a>.</p>
+</section>
+
+<section id="phase4">
+<div class="phasehead"><div><div class="section-kicker">Phase 4</div><h2>5. AI Infrastructure Engineering</h2></div><span class="duration">Approx. 6–9 months</span></div>
+<p>Enter this specialization after gaining a reasonable understanding of programming, architecture, operating systems and performance. The goal is to understand how models are trained, served and executed efficiently—not just how to call an AI API.</p>
+<h3>A. Machine Learning Fundamentals</h3>
+<ul><li>Linear algebra, gradients and optimization</li><li>Neural networks and backpropagation</li><li>CNNs, transformers and attention</li><li>Embeddings and model evaluation</li><li>Training workflows and PyTorch</li></ul>
+<p class="resources">Resources: <a href="https://d2l.ai/">Dive into Deep Learning</a> · <a href="https://pytorch.org/tutorials/">PyTorch Tutorials</a> · Stanford CS229.</p>
+<h3>B. GPU Computing</h3>
+<ul><li>GPU architecture, parallel computing and SIMT</li><li>CUDA programming and kernels</li><li>Threads, blocks and warps</li><li>Registers, shared memory and global memory</li><li>Memory coalescing and synchronization</li><li>GPU profiling and kernel optimization</li></ul>
+<div class="project"><strong>Project: CUDA Matrix Multiplication</strong><br>Implement a basic matrix multiplication kernel, validate correctness, benchmark against a CPU implementation and progressively optimize memory access and thread organization.</div>
+<p class="resources">Resource: <a href="https://docs.nvidia.com/cuda/cuda-c-programming-guide/">NVIDIA CUDA C++ Programming Guide</a>.</p>
+<h3>C. ML Systems & Inference</h3>
+<ul><li>Model serving and inference pipelines</li><li>Quantization and batching</li><li>Dynamic / continuous batching</li><li>KV cache and Paged Attention concepts</li><li>Tensor and pipeline parallelism</li><li>Model sharding and GPU memory management</li><li>Latency, throughput and cost benchmarking</li></ul>
+<div class="project"><strong>Projects</strong><br>Build a basic inference server; add request batching; measure latency and throughput; explore KV caching; compare a serving system such as vLLM with your baseline.</div>
+<p class="resources">Explore: <a href="https://docs.vllm.ai/">vLLM documentation</a> · <a href="https://github.com/triton-inference-server/server">NVIDIA Triton Inference Server</a> · <a href="https://triton-lang.org/">Triton language</a>.</p>
+</section>
+
+<section id="phase5">
+<div class="phasehead"><div><div class="section-kicker">Phase 5</div><h2>6. Infrastructure & Security Engineering</h2></div><span class="duration">Parallel foundation</span></div>
+<p>Security should be considered throughout systems and infrastructure work. Study the fundamentals alongside the other phases, then decide whether to specialize.</p>
+<div class="grid">
+<div class="card"><h3>Systems & Memory Security</h3><ul><li>Memory safety and common memory errors</li><li>Process isolation and privilege boundaries</li><li>Secure coding practices</li><li>Sandboxing and system hardening</li></ul></div>
+<div class="card"><h3>Network & Cloud Security</h3><ul><li>TLS and secure communication</li><li>Firewalls and network segmentation</li><li>IAM and access control</li><li>Container and cloud isolation</li></ul></div>
+<div class="card"><h3>Security Concepts</h3><ul><li>Cryptographic hashes and encryption</li><li>Authentication and authorization</li><li>Threat modeling</li><li>Logging, auditing and incident response basics</li></ul></div>
+<div class="card"><h3>Possible roles</h3><ul><li>Systems Security Engineer</li><li>Infrastructure Security Engineer</li><li>Cloud Security Engineer</li><li>Product Security Engineer</li></ul></div>
+</div>
+<p class="resources">Resources: <a href="https://pdos.csail.mit.edu/6.858/">MIT 6.858 Computer Systems Security</a> · <a href="https://owasp.org/">OWASP</a> · Linux security documentation.</p>
+</section>
+
+<section id="specialize">
+<div class="section-kicker">Phase 6</div><h2>7. Choose One Deep Technical Domain</h2>
+<p>After the common foundation, explore each area through a small project. Choose one domain for sustained, deeper work rather than spreading effort equally across all of them.</p>
+<div class="grid">
+<div class="card"><h3>AI Infrastructure / GPU Computing</h3><p>CUDA, GPU architecture, kernel optimization, inference engines and distributed training.</p><p class="muted"><strong>Potential roles:</strong> GPU Software Engineer, ML Systems Engineer, Inference Engineer.</p></div>
+<div class="card"><h3>Database Internals</h3><p>Storage engines, query engines, indexing, transaction processing and vector databases.</p><p class="muted"><strong>Potential roles:</strong> Database Engineer, Storage Engineer.</p></div>
+<div class="card"><h3>Kernel Engineering</h3><p>Linux kernel, device drivers, memory management, scheduling and filesystems.</p><p class="muted"><strong>Potential roles:</strong> Kernel Engineer, Systems Software Engineer.</p></div>
+<div class="card"><h3>Compiler Engineering</h3><p>Lexing, parsing, AST, intermediate representation, optimization and code generation.</p><p class="muted"><strong>Potential roles:</strong> Compiler Engineer, Systems Software Engineer.</p></div>
+<div class="card"><h3>Systems Security</h3><p>Kernel security, memory safety, sandboxing, hypervisors and cloud isolation.</p><p class="muted"><strong>Potential roles:</strong> Systems Security Engineer, Infrastructure Security Engineer.</p></div>
+</div>
+<div class="callout warning"><strong>Decision rule:</strong> Do not select a specialization only because its job title sounds attractive. Try a small implementation, read technical documentation, and see whether you enjoy debugging and understanding its internals.</div>
+</section>
+
+<section id="roles">
+<div class="section-kicker">Career map</div><h2>8. Job roles and their core skill combinations</h2>
+<table><thead><tr><th>Job role</th><th>Core knowledge</th></tr></thead><tbody>
+<tr><td>AI Infrastructure Engineer</td><td>Distributed systems + GPU + ML systems</td></tr>
+<tr><td>GPU Software Engineer</td><td>C++ + CUDA + computer architecture</td></tr>
+<tr><td>ML Systems Engineer</td><td>Machine learning + systems + performance</td></tr>
+<tr><td>Inference Engineer</td><td>GPU + model serving + optimization</td></tr>
+<tr><td>Performance Engineer</td><td>Architecture + profiling + optimization</td></tr>
+<tr><td>Distributed Systems Engineer</td><td>Networking + OS + replication + consensus</td></tr>
+<tr><td>Infrastructure Software Engineer</td><td>C++ / Go / Rust + Linux + networking</td></tr>
+<tr><td>Platform Engineer</td><td>Cloud + Kubernetes + automation</td></tr>
+<tr><td>Storage Engineer</td><td>Filesystems + database internals + I/O</td></tr>
+<tr><td>Database Engineer</td><td>Algorithms + storage + transactions</td></tr>
+<tr><td>Cloud Infrastructure Engineer</td><td>Distributed systems + cloud + security</td></tr>
+</tbody></table>
+<p class="small">Job titles vary between companies. The table describes common skill overlap, not a universal job specification.</p>
+</section>
+
+<section id="year1">
+<div class="section-kicker">Suggested timeline</div><h2>9. First 12 Months — Systems Foundation</h2>
+<p>This is an illustrative sequence, not a deadline. Adjust it around university coursework, exams and project workload. It is better to understand and implement fewer topics than rush through everything.</p>
+<div class="timeline">
+<article><h3>Months 1–2: Programming & Architecture</h3><ul><li>C/C++ fundamentals, pointers and memory</li><li>OOP, STL and DSA practice</li><li>Computer architecture basics</li></ul></article>
+<article><h3>Months 3–4: Linux & Operating Systems</h3><ul><li>Linux commands, shell and Bash</li><li>Processes, threads and memory management</li><li>System calls and Mini Unix Shell</li></ul></article>
+<article><h3>Months 5–6: Networking</h3><ul><li>TCP/IP, DNS, HTTP and sockets</li><li>Build a multithreaded web server</li></ul></article>
+<article><h3>Months 7–8: Database Internals</h3><ul><li>B+ Trees, hashing and file storage</li><li>Indexing and a basic database engine</li></ul></article>
+<article><h3>Months 9–10: Distributed Systems</h3><ul><li>RPC, replication and consistency</li><li>Fault tolerance and Raft fundamentals</li></ul></article>
+<article><h3>Months 11–12: Infrastructure</h3><ul><li>Docker and cloud fundamentals</li><li>Kubernetes basics and monitoring</li><li>Deploy and document a distributed project</li></ul></article>
+</div>
+<p class="muted">After this foundation, begin a deeper specialization such as AI Infrastructure / GPU Computing, Database Internals, Kernel Engineering, Compiler Engineering or Systems Security.</p>
+</section>
+
+<section id="method">
+<div class="section-kicker">How to learn</div><h2>10. Use an engineering learning cycle</h2>
+<div class="flow">
+<div class="flowbox"><strong>1. Understand</strong><br><span class="muted">What problem does this concept solve, and why does it exist?</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>2. Study internals</strong><br><span class="muted">Understand the mechanisms and trade-offs.</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>3. Implement</strong><br><span class="muted">Build a small version yourself.</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>4. Benchmark</strong><br><span class="muted">Measure correctness, latency, throughput and resource use.</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>5. Build</strong><br><span class="muted">Turn the implementation into a complete project.</span></div><div class="arrow">↓</div>
+<div class="flowbox"><strong>6. Document</strong><br><span class="muted">Write architecture, design decisions, benchmarks and limitations.</span></div>
+</div>
+<div class="callout"><strong>Portfolio standard:</strong> A strong systems project should include a clear README, architecture diagram, build/run instructions, tests, benchmark methodology, measured results and known limitations. Explain what you implemented yourself and what libraries you used.</div>
+</section>
+
+<section id="resources">
+<div class="section-kicker">Resource library</div><h2>11. Core resources to keep</h2>
+<table><thead><tr><th>Resource</th><th>Use it for</th><th>Link</th></tr></thead><tbody>
+<tr><td>CS50x</td><td>Programming and CS fundamentals</td><td><a href="https://cs50.harvard.edu/x/">Website</a></td></tr>
+<tr><td>Nand2Tetris</td><td>Hardware/software foundations</td><td><a href="https://www.nand2tetris.org/">Website</a></td></tr>
+<tr><td>OSTEP</td><td>Operating systems</td><td><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/">Free book</a></td></tr>
+<tr><td>CS:APP</td><td>Computer systems and memory</td><td><a href="https://csapp.cs.cmu.edu/">Website</a></td></tr>
+<tr><td>Beej’s Guide</td><td>Network programming</td><td><a href="https://beej.us/guide/bgnet/">Guide</a></td></tr>
+<tr><td>CMU 15-445</td><td>Database systems</td><td><a href="https://15445.courses.cs.cmu.edu/">Course</a></td></tr>
+<tr><td>MIT 6.5840</td><td>Distributed systems</td><td><a href="https://pdos.csail.mit.edu/6.5840/">Course</a></td></tr>
+<tr><td>Dive into Deep Learning</td><td>Machine learning foundations</td><td><a href="https://d2l.ai/">Book</a></td></tr>
+<tr><td>PyTorch Tutorials</td><td>ML implementation</td><td><a href="https://pytorch.org/tutorials/">Tutorials</a></td></tr>
+<tr><td>CUDA Guide</td><td>GPU programming</td><td><a href="https://docs.nvidia.com/cuda/cuda-c-programming-guide/">Documentation</a></td></tr>
+<tr><td>vLLM</td><td>LLM inference serving</td><td><a href="https://docs.vllm.ai/">Documentation</a></td></tr>
+<tr><td>MIT 6.858</td><td>Computer systems security</td><td><a href="https://pdos.csail.mit.edu/6.858/">Course</a></td></tr>
+</tbody></table>
+</section>
+
+<footer>
+<p><strong>Personal learning document — version 1.0</strong></p>
+<p>Use this as a long-term map, not a rigid checklist. Revisit the plan every semester. Prioritize fundamentals, build projects incrementally, and choose specialization based on sustained interest and evidence from your own work.</p>
+<p class="small">Tip: Save this HTML file locally. It works offline; resource links require an internet connection. Use your browser’s Print option to save a PDF copy.</p>
+</footer>
+</main>
+</body>
+</html>
